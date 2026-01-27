@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "hotel"
+version = "0.1.0"
+description = "Сервис управления номерами отелей и бронированиями"
+authors = ["Pavel <email@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+django = "^6.0.1"
+djangorestframework = "^3.14"
+django-cors-headers = "^4.2"
+
+[tool.poetry.group.dev.dependencies]
+black = "^23.0"
+isort = "^5.12"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
