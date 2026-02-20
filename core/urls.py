@@ -14,29 +14,9 @@ Including another URLconf
     1. Import the include() function: from django.urls import include, path
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
-from django.contrib import admin
-from django.urls import path
-from django.contrib import admin
-from django.urls import path, include
-from hotel.views import (
-    HotelRoomCreateView,
-    HotelRoomDeleteView,
-    HotelRoomListView,
-    BookingCreateView,
-    BookingDeleteView,
-    BookingListView,
-)
+
+from django.urls import include, path
 
 urlpatterns = [
-    path('admin/', admin.site.urls),
-
-    # API endpoints для номеров отеля
-    path('rooms/create/', HotelRoomCreateView.as_view(), name='room-create'),
-    path('rooms/delete/', HotelRoomDeleteView.as_view(), name='room-delete'),
-    path('rooms/list/', HotelRoomListView.as_view(), name='room-list'),
-
-    # API endpoints для бронирований
-    path('bookings/create/', BookingCreateView.as_view(), name='booking-create'),
-    path('bookings/delete/', BookingDeleteView.as_view(), name='booking-delete'),
-    path('bookings/list/', BookingListView.as_view(), name='booking-list'),
+    path("", include("booking.urls")),
 ]

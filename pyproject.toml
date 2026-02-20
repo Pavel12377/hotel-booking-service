@@ -1,19 +1,43 @@
 [tool.poetry]
-name = "hotel"
+name = "hotel-booking-service"
 version = "0.1.0"
 description = "Сервис управления номерами отелей и бронированиями"
 authors = ["Pavel <email@example.com>"]
+package-mode = false
 
 [tool.poetry.dependencies]
 python = "^3.12"
 django = "^6.0.1"
 djangorestframework = "^3.14"
 django-cors-headers = "^4.2"
+psycopg = { extras = ["binary"], version = "^3.2" }
+pydantic-settings = "^2.2"
 
 [tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+pytest-django = "^4.8"
+factory-boy = "^3.3"
 black = "^23.0"
 isort = "^5.12"
+ruff = "^0.6"
+pre-commit = "^3.8"
 
 [build-system]
 requires = ["poetry-core"]
 build-backend = "poetry.core.masonry.api"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+exclude = [
+  ".venv",
+  "migrations",
+  "__pycache__",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["booking", "hotel_drf"]

@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a08d5440-1b11-4416-9b69-27954db26471" name="Changes" comment="feat: создать миграции">
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/hotel-booking-service.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.pre-commit-config.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/booking/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/booking/migrations/0001_initial.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/booking/migrations/0002_alter_booking_options_remove_booking_created_at_and_more.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/booking/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/booking/serializers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/booking/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/booking/tests/test_bookings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/booking/tests/test_rooms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/booking/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/booking/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/poetry.lock" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pytest.ini" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/asgiref-3.11.0.dist-info/INSTALLER" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/asgiref-3.11.0.dist-info/METADATA" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/asgiref-3.11.0.dist-info/RECORD" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/asgiref-3.11.0.dist-info/WHEEL" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/asgiref-3.11.0.dist-info/licenses/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/asgiref-3.11.0.dist-info/top_level.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/asgiref/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/asgiref/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/asgiref/sync.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/asgiref/sync.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/asgiref/wsgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/asgiref/wsgi.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django-6.0.1.dist-info/INSTALLER" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django-6.0.1.dist-info/METADATA" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django-6.0.1.dist-info/RECORD" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django-6.0.1.dist-info/REQUESTED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django-6.0.1.dist-info/WHEEL" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django-6.0.1.dist-info/entry_points.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django-6.0.1.dist-info/licenses/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django-6.0.1.dist-info/licenses/LICENSE.python" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django-6.0.1.dist-info/top_level.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/conf/locale/sr_Latn/LC_MESSAGES/django.po" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/conf/locale/sr_Latn/LC_MESSAGES/django.po" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/locale/sr_Latn/LC_MESSAGES/django.po" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/locale/sr_Latn/LC_MESSAGES/django.po" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/css/changelists.css" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/css/changelists.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/css/dark_mode.css" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/css/dark_mode.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/css/forms.css" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/css/forms.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/SelectFilter2.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/SelectFilter2.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/admin/RelatedObjectLookups.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/admin/RelatedObjectLookups.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/af.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/af.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ar.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ar.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/az.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/az.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/bg.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/bg.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/bn.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/bn.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/bs.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/bs.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ca.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ca.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/cs.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/cs.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/da.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/da.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/de.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/de.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/dsb.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/dsb.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/el.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/el.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/en.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/en.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/es.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/es.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/et.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/et.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/eu.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/eu.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/fa.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/fa.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/fi.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/fi.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/fr.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/fr.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/gl.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/gl.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/he.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/he.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/hi.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/hi.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/hr.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/hr.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/hsb.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/hsb.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/hu.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/hu.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/hy.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/hy.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/id.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/id.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/is.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/is.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/it.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/it.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ja.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ja.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ka.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ka.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/km.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/km.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ko.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ko.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/lt.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/lt.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/lv.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/lv.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/mk.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/mk.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ms.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ms.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/nb.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/nb.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ne.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ne.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/nl.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/nl.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/pl.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/pl.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ps.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ps.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/pt-BR.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/pt-BR.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/pt.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/pt.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ro.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ro.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ru.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/ru.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/sk.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/sk.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/sl.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/sl.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/sq.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/sq.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/sr-Cyrl.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/sr-Cyrl.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/sr.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/sr.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/sv.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/sv.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/th.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/th.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/tk.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/tk.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/tr.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/tr.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/uk.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/uk.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/vi.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/vi.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/zh-CN.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/zh-CN.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/zh-TW.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/i18n/zh-TW.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/select2.full.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admin/static/admin/js/vendor/select2/select2.full.min.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admindocs/locale/sr_Latn/LC_MESSAGES/django.po" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admindocs/locale/sr_Latn/LC_MESSAGES/django.po" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admindocs/templates/admin_doc/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/admindocs/templates/admin_doc/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/auth/handlers/modwsgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/auth/handlers/modwsgi.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/auth/templates/registration/password_reset_subject.txt" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/auth/templates/registration/password_reset_subject.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/gis/db/backends/postgis/operations.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/gis/db/backends/postgis/operations.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/gis/gdal/LICENSE" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/gis/gdal/LICENSE" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/gis/geos/LICENSE" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/gis/geos/LICENSE" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/gis/templates/gis/kml/placemarks.kml" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/contrib/gis/templates/gis/kml/placemarks.kml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/core/handlers/asgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/core/handlers/asgi.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/db/models/base.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/db/models/base.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/db/models/sql/compiler.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/db/models/sql/compiler.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/db/models/sql/query.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/db/models/sql/query.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/dispatch/license.txt" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/dispatch/license.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/forms/templates/django/forms/attrs.html" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/forms/templates/django/forms/attrs.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/forms/templates/django/forms/errors/dict/default.html" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/forms/templates/django/forms/errors/dict/default.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/forms/templates/django/forms/errors/list/default.html" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/forms/templates/django/forms/errors/list/default.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/forms/templates/django/forms/errors/list/ul.html" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/forms/templates/django/forms/errors/list/ul.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/attrs.html" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/attrs.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/django/utils/text.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/django/utils/text.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/djangorestframework-3.16.1.dist-info/WHEEL" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/djangorestframework-3.16.1.dist-info/WHEEL" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/css/bootstrap-theme.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/css/bootstrap-theme.min.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/css/bootstrap-theme.min.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/css/bootstrap-theme.min.css.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/css/bootstrap.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/css/bootstrap.min.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/css/bootstrap.min.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/css/bootstrap.min.css.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/css/prettify.css" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/css/prettify.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/docs/css/jquery.json-view.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/docs/css/jquery.json-view.min.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/docs/js/highlight.pack.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/docs/js/highlight.pack.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/docs/js/jquery.json-view.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/docs/js/jquery.json-view.min.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/js/bootstrap.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/js/bootstrap.min.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/js/coreapi-0.1.1.js" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/rest_framework/static/rest_framework/js/coreapi-0.1.1.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/tzdata-2025.3.dist-info/WHEEL" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/tzdata-2025.3.dist-info/WHEEL" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Scripts/Activate.ps1" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Scripts/Activate.ps1" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Scripts/django-admin.exe" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Scripts/django-admin.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/asgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/asgi.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/wsgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/wsgi.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotel/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/booking/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotel/admin.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotel/apps.py" beforeDir="false" afterPath="$PROJECT_DIR$/booking/apps.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotel/migrations/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/booking/migrations/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotel/models.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotel/serializers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotel/tests.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/hotel/views.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/manage.py" beforeDir="false" afterPath="$PROJECT_DIR$/manage.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Pavel12377&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Pavel12377/hotel-booking-service&quot;,
+    &quot;accountId&quot;: &quot;01327887-fefd-42db-bad9-1a0c65ddae7f&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="38pcON8O36JKBUsZqh9ix4nF8Qi" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_MARK_IGNORED_FILES_AS_EXCLUDED&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;dev&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;File.Encoding&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-495700d161d3-aa17d162503b-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-243.22562.220" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a08d5440-1b11-4416-9b69-27954db26471" name="Changes" comment="" />
+      <created>1769499920189</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1769499920189</updated>
+    </task>
+    <task id="LOCAL-00001" summary="first commit">
+      <option name="closed" value="true" />
+      <created>1769502611294</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1769502611294</updated>
+    </task>
+    <task id="LOCAL-00002" summary="first commit">
+      <option name="closed" value="true" />
+      <created>1769502667279</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1769502667279</updated>
+    </task>
+    <task id="LOCAL-00003" summary="second commit">
+      <option name="closed" value="true" />
+      <created>1769502831622</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1769502831622</updated>
+    </task>
+    <task id="LOCAL-00004" summary="feat: добавить модели HotelRoom и Booking">
+      <option name="closed" value="true" />
+      <created>1769507947137</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1769507947137</updated>
+    </task>
+    <task id="LOCAL-00005" summary="feat: добавить файл pyproject.toml">
+      <option name="closed" value="true" />
+      <created>1769508381118</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1769508381118</updated>
+    </task>
+    <task id="LOCAL-00006" summary="feat: добавить сериализаторы HotelRoomSerializer, BookingSerializer, BookingListSerializer">
+      <option name="closed" value="true" />
+      <created>1769519625491</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1769519625491</updated>
+    </task>
+    <task id="LOCAL-00007" summary="feat: добавить хендлеры">
+      <option name="closed" value="true" />
+      <created>1769520203694</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1769520203694</updated>
+    </task>
+    <task id="LOCAL-00008" summary="feat: добавить урлы">
+      <option name="closed" value="true" />
+      <created>1769520433947</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1769520433947</updated>
+    </task>
+    <task id="LOCAL-00009" summary="feat: создать миграции">
+      <option name="closed" value="true" />
+      <created>1769521846211</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1769521846211</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
+    <servers />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName="docker-compose.yml" />
+    <option featureType="com.intellij.fileTypeFactory" implementationName=".env" />
+    <option featureType="com.intellij.fileTypeFactory" implementationName="*.ini" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial commit" />
+    <MESSAGE value="first commit" />
+    <MESSAGE value="second commit" />
+    <MESSAGE value="feat: добавить модели HotelRoom и Booking" />
+    <MESSAGE value="feat: добавить файл pyproject.toml" />
+    <MESSAGE value="feat: добавить сериализаторы HotelRoomSerializer, BookingSerializer, BookingListSerializer" />
+    <MESSAGE value="feat: добавить хендлеры" />
+    <MESSAGE value="feat: добавить урлы" />
+    <MESSAGE value="feat: создать миграции" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: создать миграции" />
+  </component>
+</project>
